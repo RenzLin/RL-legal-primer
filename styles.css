@@ -470,3 +470,111 @@ header::after {
 .modal-btn:hover {
     background-color: #334155;
 }
+
+.laws-covered {
+    max-width: 53rem;
+    margin: 3rem auto 4rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid #e2e8f0;
+}
+
+.laws-covered h2 {
+    font-size: 1.75rem;
+    color: #0f172a;
+    margin-bottom: 0.5rem;
+}
+
+.laws-intro {
+    color: #475569;
+    font-size: 1.05rem;
+    margin-bottom: 2rem;
+}
+
+.laws-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem 3rem;
+}
+
+.law-category h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #0f172a;
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+    margin-bottom: 0.85rem;
+    border-bottom: 2px solid #cbd5e1;
+}
+
+.law-category ul {
+    list-style-type: disc;
+    padding-left: 1.25rem;
+    margin: 0;
+}
+
+.law-category li {
+    margin-bottom: 0.55rem;
+    line-height: 1.5;
+    color: #334155;
+}
+
+.law-category a {
+    color: #1e293b;
+    text-decoration: underline;
+    text-decoration-color: #94a3b8;
+    text-underline-offset: 3px;
+    transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.law-category a:hover {
+    color: #0f172a;
+    text-decoration-color: #0f172a;
+}
+
+.law-category .empty-note {
+    list-style: none;
+    margin-left: -1.25rem;
+    color: #64748b;
+    font-style: italic;
+    font-size: 0.95rem;
+}
+
+
+@media (max-width: 768px) {
+    .laws-grid {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+    }
+}
+
+.page-layout {
+    display: grid;
+    grid-template-columns: 17rem minmax(0, 1fr);
+    gap: 2.5rem;
+    align-items: start; 
+}
+
+.sidebar {
+    position: sticky;
+    top: 2rem; 
+    
+    
+    max-height: calc(100vh - 4.5rem); 
+    
+    overflow-y: auto;
+    overscroll-behavior: contain; 
+    padding-bottom: 1.5rem;     
+    align-self: start;
+}
+
+@media (max-width: 820px) {
+    .page-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: static;
+        max-height: none;
+        overflow-y: visible;
+    }
+}
