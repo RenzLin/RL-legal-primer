@@ -158,18 +158,20 @@ header::after {
     font-weight:600; 
 }
 
-.topics-section{
-    width:100%;
+.topics-section {
+    width: 100%;
     background-color: #f4f6f8;
-         background-image:
-    linear-gradient(to bottom, rgba(244, 246, 248, 1) 0%, rgba(244, 246, 248, 0.8) 15%, rgba(244, 246, 248, 1) 100%),
+    background-image:
+        linear-gradient(to bottom, rgba(244, 246, 248, 1) 0%, rgba(244, 246, 248, 0.8) 15%, rgba(244, 246, 248, 1) 100%),
         url('d095c139-0c43-4e95-9c11-399d4824cf7d.jpg');
-    background-size:cover;
-    background-position:center;
+    background-size: cover;
+    background-position: center;
     background-repeat: no-repeat;
-    padding-bottom: 6rem;
-    margin:0;
-    display:block;
+    padding-top: 6rem;
+    padding-bottom: 8rem;
+    margin: 0;
+    display: block;
+    box-sizing: border-box;
 }
 .topics-section h2 {
     font-size: 3rem;
@@ -305,12 +307,6 @@ header::after {
     justify-content: center;        
 }
 
-/* Sticky Sidebar */
-.sidebar {
-    position: sticky;
-    top: 6rem;                       
-    overflow-wrap: break-word;       
-}
 
 .toc h3 {
     font-size: 1rem;
@@ -472,16 +468,38 @@ header::after {
 }
 
 .laws-covered {
-    max-width: 53rem;
-    margin: 3rem auto 4rem;
-    padding-top: 2.5rem;
+    max-width: 100rem;
+    margin: 0 auto;
+    padding: 4rem 3rem 5rem;
     border-top: 1px solid #e2e8f0;
+    text-align: center;
+    font-family: sans-serif;
+    background-color: #d9dcde;
+    background-image:
+        linear-gradient(to bottom, rgba(244, 246, 248, 1) 0%, rgba(244, 246, 248, 0.8) 15%, rgba(244, 246, 248, 1) 100%),
+        url('Gemini_Generated_Image_22t82422t82422t8.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-sizing: border-box;
 }
 
 .laws-covered h2 {
-    font-size: 1.75rem;
+      font-size: 3rem;
+    font-weight: 800;
     color: #0f172a;
-    margin-bottom: 0.5rem;
+    margin-top:0;
+    margin-bottom:1.25rem;
+    letter-spacing: -0.02em;
+}
+
+.hero h2{
+    font-size: 3rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin-top:0;
+    margin-bottom:1.25rem;
+    letter-spacing: -0.02em;
 }
 
 .laws-intro {
@@ -493,17 +511,19 @@ header::after {
 .laws-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 2rem 3rem;
+    gap: 2rem;
+    max-width: 56rem;
+    margin: 2rem auto 0;
 }
 
 .law-category h3 {
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     font-weight: 700;
     color: #0f172a;
-    padding-bottom: 0.5rem;
+    padding-bottom: 0.6rem;
     margin-top: 0;
-    margin-bottom: 0.85rem;
-    border-bottom: 2px solid #cbd5e1;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #e2e8f0;
 }
 
 .law-category ul {
@@ -537,6 +557,21 @@ header::after {
     color: #64748b;
     font-style: italic;
     font-size: 0.95rem;
+}
+
+.law-category {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 1px solid #e2e8f0;
+    border-radius: 0.5rem;
+    padding: 1.75rem 2rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+.law-category ul {
+    list-style-type: disc;
+    padding-left: 1.25rem;
+    margin: 0;
 }
 
 
