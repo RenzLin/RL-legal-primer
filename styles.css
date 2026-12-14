@@ -68,8 +68,12 @@ header::after {
     flex: 1;
 }
 
-#home, #about, #topics, #laws {
+#home, #about, #topics {
     scroll-margin-top: 4.8rem; 
+}
+
+#laws {
+    scroll-margin-top: 3rem; 
 }
 
 .hero {
